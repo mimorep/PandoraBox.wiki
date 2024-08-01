@@ -13,7 +13,34 @@
 
 # What is PandoraBox?
 
+Pandora Box is a **Windows 11 debloated ISO**. This image contains all the tools that I consider necessary and essential to perform **forensic **work on machines and/or **analyze malware samples (static/dynamic)**.
+
+The ISO follows a plug-and-play dynamic, that is, you will simply have to install it on:
+
+- Your machine
+- A virtual machine
+- USB
+- Ventoy
+
+And thanks to the programs developed by me, it will auto-configure itself without requiring your headaches, it also has a program that you can find on the desktop and the Taskbar with which you can update all the tools that are included.
+
 # Why PandoraBox?
+
+There are numerous competitors on the market right now. One of the most famous and for me one of the best is [Flare](https://github.com/mandiant/flare-vm) (which if you don't know I recommend you take a look at).
+
+But why should you use Pandora instead of Flare? The solution is simple, **Pandora does not require an internet connection to meet its technical needs**.
+
+When you use Flare, what the script mainly does is connect to the internet through the Chocolatey utility, to download numerous configuration packages.
+
+Pandora does not need this connection to be used (there is a purely aesthetic part for which you will need the internet, but it is not mandatory at all).
+
+In which cases will it be better to use Pandora then:
+
+- **Laboratories without an internet connection**
+- Situations where you need to set up an environment quickly (for example with Ventoy)
+- **Proxmox **type solutions
+- Laboratories where you want to have the tools always up to date.
+- Personal preference over the others
 
 # Get Support
 
