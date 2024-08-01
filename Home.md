@@ -56,13 +56,6 @@ If you like the distro and want to support the project, you can do so on the fol
 
 <img src="https://github.com/user-attachments/assets/a4b82e78-91b7-4880-b693-786d0cd6215b" data-canonical-src="https://github.com/user-attachments/assets/a4b82e78-91b7-4880-b693-786d0cd6215b" width="100" height="100"/>
 
-![Github-sponsors](https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=#EA4AAA)()
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/C0C1EGEYL)
-
-<a href="https://www.buymeacoffee.com/M7Dev" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
-
-
 # Follow me on social media
 
 You can follow me on both [GitHub](https://github.com/mimorep) and [LinkedIn](https://www.linkedin.com/in/miguel-moreno-pastor/) to stay informed of updates and news.
