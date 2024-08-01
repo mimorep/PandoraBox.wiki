@@ -9,4 +9,16 @@
 ![GitHub watchers](https://img.shields.io/github/watchers/mimorep/PandoraBox)
 ![GitHub Repo stars](https://img.shields.io/github/stars/mimorep/PandoraBox)
 
-![M7Logo3](https://github.com/user-attachments/assets/4199c3de-eba0-44c4-9de9-fca137761acb)
+<img src="https://github.com/user-attachments/assets/4199c3de-eba0-44c4-9de9-fca137761acb" data-canonical-src="https://github.com/user-attachments/assets/4199c3de-eba0-44c4-9de9-fca137761acb" width="350" height="400"/>
+
+# What is PandoraBox?
+
+# Why PandoraBox?
+
+# Get Support
+
+# Support the project
+
+# Follow me on social media
+
+
