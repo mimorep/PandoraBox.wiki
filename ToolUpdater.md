@@ -8,5 +8,16 @@ Imagine that you have being working with Pandora for a year and the tools includ
 
 # Where to find the tool?
 
+You can find the tool in the next path:
+
+```
+C:\pandora_tool_updater.exe
+```
+
+Just execute it with double click. There will also be a shorcut to the application on the Taskbar as well as on the user's desktop
+
+
 # How to use the tool?
+
+After the double click, an splash screen will be show to the user, wait till de animation completes.
 
