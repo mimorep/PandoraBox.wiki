@@ -1,5 +1,6 @@
 # What tools are included on the Foresics suit?
 
+The tools included on this section are the tools that base on my experience, are handy to use in any tipo of forensic investigation. If you have some sugestions of new tools to add or change, or update, you can open an issue [here](https://github.com/mimorep/PandoraBox/issues).
 
 # Folder structure
 
